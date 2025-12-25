@@ -1,0 +1,37 @@
+Intelligent Maintenance Monitoring Dashboard:
+Overview:
+Our custom Airport Maintenance Alerts Dashboard offers real-time visibility into facility 
+issues reported across airport zones. Designed to work seamlessly with ServiceNow ITSM and 
+mobile app inputs, it provides both operational teams and administrators with instant insights.
+
+❖ Interactive Map View
+Highlights locations with unresolved maintenance issues (e.g., broken faucets, water leaks). 
+Red markers indicate open reports, while blue marks resolved ones.
+❖ Issue Filters & Controls
+Users can filter by issue type (restroom, elevator, etc.), status (open/resolved), region, and 
+even specific airport zones.
+❖ Performance Gauge
+Displays percentage of airport facilities currently experiencing issues. Enables management 
+to monitor trends and take proactive steps.
+❖ Issue Table Summary
+Shows reported issues, area, time since reported, and current status. Helps with prioritization 
+and resource assignment.
+Benefits & Use Case of the Dashboard:
+Real-Time Benefits:
+• Ensures quick identification of problem areas.
+• Enables automated routing of maintenance tickets using ServiceNow assignment rules.
+• Enhances passenger experience by speeding up resolution and increasing transparency
+• Supports data-driven decisions through visual monitoring of maintenance KPIs.
+Technical Integration:
+• Backend powered by ServiceNow Incident & Case Management.
+• Mobile app sync allows passengers/staff to report issues instantly.
+• AI/ML models suggest probable root causes based on historic data.
+• Can be scaled across terminals or even to multiple airports.
+Conclusion:
+▪ The proposed solution transforms airport facility maintenance by introducing a digital, 
+real-time reporting system that is accessible to both staff and passengers. 
+▪ With automated task assignment, live status tracking, and intuitive dashboards, it ensures 
+faster resolution of issues and improved accountability. 
+▪ The integration of AI for smart triaging and IoT for predictive maintenance adds 
+intelligence to the system. Passengers can report problems easily via QR codes or the 
+mobile app, while teams receive instant alerts and updates.

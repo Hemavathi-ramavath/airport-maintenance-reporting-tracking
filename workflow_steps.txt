@@ -1,0 +1,41 @@
+Elements to include in Design:
+• Service Catalog: For easy submission ofmaintenance and facility issue reports by staff and
+passengers
+• Incident/Case Management: To manage, track, and resolve reported issues efficiently
+• Assignment Rules: For automatic routing oftasks to the correct maintenance teams based on
+issue type or location
+• Mobile App: Allowing on-the-go issue reporting and status updates for both staff and
+passengers
+• Notifications & Alerts: Real-time updates on issue status, escalations, and resolution
+confirmations
+• Dashboards & Reporting: For monitoring maintenance trends, response times, and overall
+facility health 
+• Knowledge Base: Providing self-help resources for minor issues or frequently asked
+questions
+Workflow Designer: To build and customize automated processes for issue triage, escalation, and closure 
+
+Challenge Importance:
+• Passenger Experience is Directly Affected Unresolved maintenance issues degrade comfort, 
+safety, and satisfaction levels, leading to poor traveller experiences and negative airport 
+ratings.
+• Operational Inefficiency Due to Manual Processes Delayed issue reporting and lack of 
+automation slow down task assignments, increase downtime, and strain facility management 
+resources.
+• Lack of Transparency & Real-Time Visibility Without centralized tracking, management 
+cannot monitor maintenance status, response times, or team accountability effectively.
+• Missed Opportunities for Proactive Maintenance Current reactive methods fail to prevent 
+issues before breakdowns, resulting in higher repair costs, emergency escalations, and 
+operational disruptions.
+
+Innovation Angle:
+• Proactive Maintenance with IoT & Predictive Analytics Our solution leverages IoT sensors 
+for real-time anomaly detection, enabling proactive maintenance before issues escalate into 
+failures.
+• AI-Driven Auto-Triage for Faster Resolutions AI models automatically categorize reported 
+issues and suggest resolutions, reducing manual intervention and speeding up task handling.
+• QR Code & Digital Twin Integration for Enhanced Visibility QR-based instant issue 
+reporting with geo-tagging, combined with Digital Twin visualization, provides real-time 
+asset monitoring and precision task assignment.
+• End-to-End Feedback Loop & Transparency Dashboards Automated passenger feedback 
+collection post-resolution ensures service quality tracking, while real-time dashboards offer 
+management full visibility into issue trends and team performance.
